@@ -4,7 +4,7 @@ from app.services.policy_service import search_policy
 from app.services.order_service import get_order_details
 from app.services.escalation_service import create_escalation
 from app.services.ai_service import get_ai_response
-
+from app.services.guardrails import is_risky_question
 
 def handle_customer_question(
     question: str,
@@ -25,13 +25,13 @@ def handle_customer_question(
         "threat",
     ]
 
-    if any(word in question_lower for word in risky_words):
+    if is_risky_question(question):
         create_escalation(question, order_id, db)
 
         return {
-            "answer": "Your request has been forwarded to human support.",
-            "escalated": True
-        }
+        "answer": "Your request has been forwarded to human support. Our support team will assist you.",
+        "escalated": True
+       }
 
     context = ""
 

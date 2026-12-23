@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Agent</title>
+    <link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <div class="avatar">AI</div>
+            <div>
+                <h2>Customer Support</h2>
+                <p>AI Assistant · Online</p>
+            </div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                Hello! Welcome to our store. How can I help you today?
+            </div>
+        </div>
+
+        <div class="order-input">
+            <input
+                type="number"
+                id="orderIdInput"
+                placeholder="Order ID (optional)"
+            >
+        </div>
+
+        <div class="chat-input">
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Type your question..."
+            >
+            <button id="sendButton">Send</button>
+        </div>
+
+        <div class="footer-text">
+            Powered by Gemini AI
+        </div>
+
+    </div>
+
+    <script src="/ui/script.js"></script>
+</body>
+</html>
