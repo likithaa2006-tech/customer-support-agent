@@ -1,0 +1,28 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/ 
+.ruff_cache/
+.env
+*.db
+.idea/
+.vscode/
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Pytest
+.pytest_cache/
